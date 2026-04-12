@@ -1,0 +1,10 @@
+tx-9
+rx-10
+
+led
+----
+gnd-small pin
+13-big pin
+
+gnd-gnd
+vcc-3.3v
