@@ -1,0 +1,3 @@
+OUT-D8
+VCC-3V3
+GND-GND
